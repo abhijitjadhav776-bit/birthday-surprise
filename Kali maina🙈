@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Birthday Surprise</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+text-align:center;
+background:linear-gradient(120deg,#ff4e8a,#ff9a9e);
+color:white;
+overflow:hidden;
+}
+
+.container{
+margin-top:15vh;
+}
+
+h1{
+font-size:55px;
+animation: glow 2s infinite alternate;
+}
+
+h2{
+font-size:35px;
+}
+
+@keyframes glow{
+from{color:#fff;}
+to{color:#ffd166;}
+}
+
+p{
+font-size:22px;
+margin-top:20px;
+}
+
+.heart{
+position:fixed;
+font-size:24px;
+animation: fall linear infinite;
+}
+
+@keyframes fall{
+0%{transform:translateY(-10vh);}
+100%{transform:translateY(110vh);}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎉 Happy Birthday 🎉</h1>
+
+<h2>Kali Maina 🙈💓</h2>
+
+<p>
+You are the most special person in my life 💖  
+</p>
+
+<p>
+I love you soo much babde 😚
+</p>
+
+<p>— From Abhijit ❤️</p>
+
+</div>
+
+<script>
+
+for(let i=0;i<50;i++){
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="💖";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(3+Math.random()*5)+"s";
+document.body.appendChild(heart);
+}
+
+</script>
+
+</body>
+</html>
